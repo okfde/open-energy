@@ -52,7 +52,7 @@ description: "Open Energy macht offene Bauanleitungen für Solar- und Windstroma
       </article>
       <article class="person-card">
         <div class="person-card__photo">
-          <img src="{{ '/assets/images/photos/team/stephanie.png' | relative_url }}" alt="Portrait von Stephanie Bergwinkl" loading="lazy">
+          <img src="{{ '/assets/images/photos/team/stephanie02.png' | relative_url }}" alt="Portrait von Stephanie Bergwinkl" loading="lazy">
         </div>
         <div class="person-card__text">
           <div class="person-card__heading">
