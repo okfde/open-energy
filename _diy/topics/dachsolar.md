@@ -7,27 +7,39 @@ intro: "Eine Solaranlage auf dem Dach erzeugt in Deutschland pro Kilowatt Leistu
 schema_note: "Die Gleichstromseite – Module, Kabel, Wechselrichter – kannst du selbst aufbauen. Ab dem Wechselrichter-Ausgang übernimmt ein eingetragener Elektrofachbetrieb."
 schema:
   - name: "Solarmodule"
-    text: "auf Schienen und Dachhaken montiert, in Strings verschaltet"
-    flow: "DC"
+    icon: solar
+    detail: "z. B. 10 kWp"
+    text: "Auf Schienen und Dachhaken montiert und in Strings verschaltet."
+    flow: dc
   - name: "Hybrid-Wechselrichter"
-    text: "mit MPP-Tracker, lädt den Akku und wandelt Gleich- in Wechselstrom"
-    flow: "DC"
+    icon: wechselrichter
+    detail: "Solar und Akku"
+    text: "Sucht mit dem MPP-Tracker den besten Arbeitspunkt der Module, lädt den Akku und wandelt Gleich- in Wechselstrom."
+    flow: dc
   - name: "Akku"
-    text: "10 kWh bei 10 kWp – erhöht den Eigenverbrauch am Abend"
-    flow: "AC"
+    icon: akku
+    detail: "10 kWh"
+    text: "Der Akku erhöht den Eigenverbrauch deines Stroms am Abend. Für die Dimensionierung gilt etwa 1 bis 1,5 kWh Speicher pro 1.000 kWh Jahresverbrauch."
+    flow: ac
     optional: true
   - name: "Zählerschrank"
-    text: "Absicherung, Anschluss durch Elektrofachbetrieb"
-    flow: "AC"
+    icon: haus
+    detail: "vom Elektriker"
+    text: "Absicherung und Anschluss durch einen Elektrofachbetrieb."
+    flow: ac
   - name: "Zweirichtungszähler"
-    text: "misst Bezug und Einspeisung – ideal als Smart Meter"
+    icon: zaehler
+    detail: "Bezug und Einspeisung"
+    text: "Misst deinen Bezug und deine Einspeisung. Ab 7 Kwp ist ein Smart Meter Pflicht."
 ---
 
 ## Worum geht es?
 
-Auf ein typisches Einfamilienhausdach passen 8 bis 12 Kilowatt Leistung. Neben der Ausrichtung zählen Verschattung, Dachneigung und der Zustand der Dacheindeckung. Ost-West-Dächer liefern übrigens mehr Strom am Morgen und Abend – genau dann, wenn du ihn brauchst.
+Auf ein typisches Einfamilienhausdach passen 8 bis 12 Kilowatt Leistung. Neben der Ausrichtung zählen Verschattung, Dachneigung und der Zustand der Dacheindeckung. Ost-West-Dächer liefern übrigens mehr Strom am Morgen und Abend, genau dann, wenn du ihn brauchst.
 
 Viele Arbeiten schaffst du selbst: Unterkonstruktion setzen, Module montieren, Gleichstromkabel verlegen und Stecker crimpen. Noch einfacher geht es in einer **Selbstbaugemeinschaft**: Nachbarinnen und Nachbarn bauen gemeinsam Anlage für Anlage auf, kaufen Material zusammen ein und teilen Werkzeug und Wissen. Für Gerüst, Elektroanschluss und Abnahme holt ihr Fachbetriebe dazu.
+
+Durch die Veränderung der Einspeisevergütung macht bei einer Dachsolaranlage ein Akku immer Sinn. Damit erhöhst du deinen Eigenverbrauch und sparst Geld. Der Akku sollte an deinen Jahresverbrauch angepasst sein. Als Faustregel gilt etwa 1 bis 1,5 kWh Speicher pro 1.000 kWh Jahresverbrauch.
 
 ## Rechtliche Rahmenbedingungen
 

@@ -7,20 +7,30 @@ intro: "Ein Steckersolargerät – oft Balkonkraftwerk genannt – besteht aus e
 schema_note: "Ein Steckersolargerät ist die kürzeste Kette vom Sonnenlicht zur Steckdose. Ein Akku mit rund 1 kWh verschiebt den Mittagsstrom in den Abend."
 schema:
   - name: "Solarmodule"
-    text: "1–4 Module an Geländer, Wand, Flachdach oder im Garten – zusammen bis 2.000 Wp"
-    flow: "Gleichstrom (DC)"
+    icon: solar
+    detail: "1–4 Module, bis 2.000 Wp"
+    text: "1–4 Module an Geländer, Wand, Flachdach oder im Garten, zusammen bis 2.000 Wp."
+    flow: dc
   - name: "Laderegler & Akku"
-    text: "ca. 1 kWh – so viel wie die Module Leistung haben"
-    flow: "Gleichstrom (DC)"
+    icon: akku
+    detail: "ca. 1 kWh"
+    text: "Ein Akku, der an deinen Verbrauch abends und nachts angepasst ist, verschiebt den Mittagsstrom in den Abend."
+    flow: dc
     optional: true
   - name: "Mikrowechselrichter"
-    text: "wandelt Gleich- in Wechselstrom, speist bis 800 VA ein"
-    flow: "Wechselstrom (AC)"
+    icon: wechselrichter
+    detail: "bis 800 VA"
+    text: "Wandelt Gleich- in Wechselstrom und speist bis 800 VA ein."
+    flow: ac
   - name: "Steckdose"
-    text: "Schuko- oder Einspeisesteckdose am eigenen Stromkreis"
-    flow: "Hausnetz"
-  - name: "Verbraucher & Zähler"
-    text: "Geräte im Haushalt nutzen den Strom zuerst; Überschuss fließt ins Netz"
+    icon: steckdose
+    detail: "einfach einstecken"
+    text: "Die Anlage wird wie jedes andere Gerät in eine Steckdose am Haus gesteckt."
+    flow: ac
+  - name: "Haushalt & Zähler"
+    icon: haus
+    detail: "Eigenverbrauch zuerst"
+    text: "Aktive Geräte im Haushalt nutzen den Strom zuerst. Was übrig bleibt, fließt ins Netz."
 ---
 
 ## Worum geht es?
@@ -28,6 +38,8 @@ schema:
 Balkonsolar ist der niedrigschwelligste Weg, selbst Strom zu erzeugen. Ein Gerät mit 800 Watt erzeugt an einem guten Standort 600 bis 900 Kilowattstunden im Jahr – genug, um die Grundlast vieler Haushalte tagsüber zu decken. Je mehr du davon selbst verbrauchst, desto schneller hat sich die Anlage bezahlt gemacht: meist nach drei bis sechs Jahren.
 
 Selbermachen lohnt sich hier besonders: Statt eines Komplettsets kannst du gebrauchte Module aus Dachanlagen nutzen, den Wechselrichter passend dazu auswählen und die Halterung selbst bauen. Wie du Module durchmisst und mit den Grenzwerten des Wechselrichters abgleichst, zeigen die Anleitungen unten.
+
+Ein Akku lohnt sich erst, wenn du eine größere Anlage hast, am besten mit den maximalen 2.000 Wp. Die Größe des Akkus hängt vor allem von deinem Verbrauch nachts ab. Die Faustregel sind hier 2 bis 3 kWh.
 
 ## Rechtliche Rahmenbedingungen
 

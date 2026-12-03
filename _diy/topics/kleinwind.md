@@ -6,24 +6,31 @@ description: "Kleinwindanlage selbst bauen: Standortwahl, Komponenten, Kosten, R
 intro: "Ein kleines Windrad erzeugt Strom, wenn die Sonne fehlt – im Winter, bei Sturm und in der Nacht. Zusammen mit Solarmodulen wird die Versorgung gleichmäßiger. Mit offenen Bauplänen und in Workshops kannst du ein Windrad selbst bauen."
 schema_note: "Ein Akku mit so viel kWh wie das Windrad kW hat, puffert die schwankende Leistung. Netzgekoppelt braucht es zusätzlich einen passenden Wechselrichter und einen Elektrofachbetrieb."
 schema:
-  - name: "Rotor"
-    text: "2–4 m Durchmesser, Blätter oft aus Holz geschnitzt"
-    flow: "dreht"
+  - name: "Rotor & Mast"
+    icon: wind
+    detail: "3 m Durchmesser"
+    text: "Die Rotorblätter sind auf den Generator und die Windverhältnisse angepasst. Der Mast ist abgespannt und lässt sich für die Wartung kippen."
+    flow: kraft
   - name: "Generator"
-    text: "Axialfluss-Generator mit Magneten, selbst gewickelt"
-    flow: "AC, schwankend"
-  - name: "Mast"
-    text: "mit Abspannung, kippbar für die Wartung"
-    flow: "Kabel"
+    icon: generator
+    detail: "selbst gewickelt"
+    text: "Axialfluss-Generator mit Ferritmagneten. Er liefert Wechselstrom, der mit dem Wind schwankt."
+    flow: ac
   - name: "Gleichrichter & Laderegler"
-    text: "mit Dump-Load, das Überschuss sicher abführt"
-    flow: "DC"
+    icon: laderegler
+    detail: "mit Dump-Load"
+    text: "Macht aus dem schwankenden Wechselstrom Gleichstrom. Die Dump-Load führt Überschuss sicher ab, damit das Windrad nicht überdreht."
+    flow: dc
   - name: "Akku"
-    text: "1 kWh bei 1 kW Windrad"
-    flow: "DC"
+    icon: akku
+    detail: "1 kWh"
+    text: "1 kWh bei 1 kW Windrad."
+    flow: dc
     optional: true
   - name: "Wechselrichter"
-    text: "Inselbetrieb mit 230 V oder Einspeisung ins Hausnetz"
+    icon: wechselrichter
+    detail: "230 V"
+    text: "Versorgt Geräte im Inselbetrieb mit 230 V oder speist ins Hausnetz ein."
 ---
 
 ## Worum geht es?

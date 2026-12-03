@@ -6,19 +6,29 @@ intro: "Mit einem dynamischen Stromtarif ändert sich der Strompreis stündlich 
 schema_note: "Der Speicher hängt wie ein Balkonkraftwerk an der Steckdose und speist höchstens 800 W ein. Eine Software steuert ihn nach dem stündlichen Strompreis und dem aktuellen Verbrauch im Haushalt."
 schema:
   - name: "Stromnetz"
-    text: "mit dynamischem Tarif"
-    flow: "AC"
+    icon: netz
+    detail: "dynamischer Tarif"
+    text: "Dynamisch bedeutet: Der Strompreis ändert sich alle 15 Minuten."
+    flow: ac
   - name: "Smart Meter"
-    text: "intelligentes Messsystem, nötig für den dynamischen Tarif"
-    flow: "Messwerte"
+    icon: zaehler
+    detail: "intelligentes Messsystem"
+    text: "Nötig für den dynamischen Tarif. Liefert die Messwerte für die Steuerung."
+    flow: daten
   - name: "Energiemanagement"
-    text: "z. B. OpenDTU-OnBattery oder evcc: lädt bei niedrigen Preisen, speist bei hohen ein"
-    flow: "steuert"
+    icon: steuerung
+    detail: "z. B. OpenDTU-OnBattery"
+    text: "Software wie OpenDTU-OnBattery oder evcc lädt bei niedrigen Preisen und speist bei hohen ein."
+    flow: daten
   - name: "Ladegerät & Mikrowechselrichter"
-    text: "lädt aus der Steckdose, speist max. 800 W zurück"
-    flow: "DC"
+    icon: wechselrichter
+    detail: "max. 800 W"
+    text: "Lädt den Akku aus der Steckdose und speist höchstens 800 W zurück."
+    flow: dc
   - name: "Akku mit BMS"
-    text: "LiFePO4-Zellen, Batteriemanagement schützt jede Zelle"
+    icon: akku
+    detail: "5 kWh"
+    text: "Der Akku besteht idR aus LiFePO4-Zellen. Das Batteriemanagement schützt jede Zelle."
 ---
 
 ## Worum geht es?

@@ -55,11 +55,11 @@ grid:
   options:
     - id: "on"
       label: "On-the-Grid"
-      description: "Meine Anlage mit dem Stromnetz verbinden, um die Stromrechnung zu verringern oder zur Energiewende beizutragen"
+      description: "Du verbindest deine Anlage mit dem Stromnetz, um die Stromrechnung zu verringern oder zur Energiewende beizutragen."
       summary: "On-the-Grid heißt: Du nutzt deinen Strom zuerst selbst, den Rest übernimmt das Netz."
     - id: "off"
       label: "Off-the-Grid"
-      description: "Unabhängig vom Stromnetz meinen Strom nutzen"
+      description: "Du nutzt deinen Strom unabhängig vom Stromnetz. Das macht nur dann Sinn, wenn du keinen Zugang dazu hast oder den Aufwand kompletter Autarkie betreiben möchtest."
       summary: "Off-the-Grid heißt: Ein Akku speichert deinen Strom, ein Laderegler schützt ihn – rechtlich die einfachste Variante, technisch die anspruchsvollste. Balkon-, Dach- und Freiflächensolar sowie Kleinwind lassen sich alle als Inselanlage bauen."
 
 # Wird statt der Karten angezeigt, wenn keine Karte zu den Antworten passt

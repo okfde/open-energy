@@ -7,20 +7,30 @@ intro: "Agri-PV nutzt eine Fläche doppelt: unten wächst Getreide, Gemüse oder
 schema_note: "Senkrechte, bifaziale Modulreihen lassen sich mit Hoftechnik selbst setzen. Hoch aufgeständerte Anlagen über Obst- oder Beerenkulturen sind eher etwas für Fachbetriebe."
 schema:
   - name: "Unterkonstruktion"
-    text: "senkrechte Reihen mit 8–12 m Abstand oder hoch aufgeständert"
-    flow: "trägt"
+    icon: gestell
+    detail: "senkrecht oder hoch"
+    text: "Senkrechte Reihen mit 8–12 m Abstand oder hoch aufgeständert über der Kultur."
+    flow: kraft
   - name: "Bifaziale Module"
-    text: "nutzen Licht von beiden Seiten, ideal in Ost-West-Ausrichtung"
-    flow: "DC"
+    icon: solar
+    detail: "z. B. 50 kWp"
+    text: "Nutzen Licht von beiden Seiten, ideal in Ost-West-Ausrichtung."
+    flow: dc
   - name: "Wechselrichter"
-    text: "String-Wechselrichter am Feldrand"
-    flow: "AC"
+    icon: wechselrichter
+    detail: "am Feldrand"
+    text: "String-Wechselrichter am Feldrand."
+    flow: ac
   - name: "Hof & Akku"
-    text: "50 kWh bei 50 kWp – Strom für Kühlung, Melkanlage, Trocknung"
-    flow: "AC"
+    icon: akku
+    detail: "50 kWh"
+    text: "50 kWh bei 50 kWp liefern Strom für Kühlung, Melkanlage oder Trocknung."
+    flow: ac
     optional: true
   - name: "Netzanschluss"
-    text: "Trafo oder Hausanschluss, abgestimmt mit dem Netzbetreiber"
+    icon: netz
+    detail: "Trafo oder Hausanschluss"
+    text: "Trafo oder Hausanschluss, abgestimmt mit dem Netzbetreiber."
 ---
 
 ## Worum geht es?

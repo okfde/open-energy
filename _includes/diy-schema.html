@@ -1,22 +1,46 @@
 {% comment %}
-  Schematische Übersicht der Anlagenkomponenten als Kette verbundener Kästen.
+  Anlagenschema: Kette aus Kästen mit Icon, verbunden durch Leitungen.
   Params: steps (Liste aus dem Front Matter `schema` einer DIY-Unterseite)
-    - name: "Solarmodule"          # Komponente
-      text: "…"                    # kurze Erklärung (optional)
-      flow: "Gleichstrom"          # Beschriftung der Verbindung zum nächsten Kasten (optional)
-      optional: true               # gestrichelter Rahmen (optional)
+    - name: "Akku"              # Komponente
+      icon: akku                # siehe _includes/diy-icon.html
+      detail: "2 kWh"           # kurze Angabe im Kasten (optional)
+      text: "…"                 # Erklärung, aufklappbar unter dem Schema (optional)
+      flow: dc                  # Leitung zum nächsten Kasten: dc, ac, daten, kraft
+      optional: true            # gestrichelter Rahmen (optional)
 {% endcomment %}
+{% assign flow_labels = "dc:Gleichstrom|ac:Wechselstrom|daten:Daten & Steuerung|kraft:Mechanisch: trägt oder treibt an" | split: "|" %}
 <ol class="diy-schema">
   {% for step in include.steps %}
     <li class="diy-schema__item{% if step.optional %} diy-schema__item--optional{% endif %}">
       <div class="diy-schema__box">
-        <span class="ui-upper-small diy-schema__num">{{ forloop.index }}{% if step.optional %} · optional{% endif %}</span>
-        <strong class="diy-schema__name">{{ step.name }}</strong>
-        {% if step.text %}<span class="ui-small diy-schema__text">{{ step.text }}</span>{% endif %}
+        {% include diy-icon.html name=step.icon %}
+        <div class="diy-schema__label">
+          <strong class="diy-schema__name">{{ step.name }}</strong>
+          {% if step.detail or step.optional %}<span class="ui-small diy-schema__detail">{{ step.detail }}{% if step.optional %}{% if step.detail %} · {% endif %}optional{% endif %}</span>{% endif %}
+        </div>
       </div>
       {% unless forloop.last %}
-        <span class="diy-schema__link" aria-hidden="true"><span class="ui-small">{{ step.flow }}</span></span>
+        {% for pair in flow_labels %}{% assign kv = pair | split: ":" %}{% if kv[0] == step.flow %}{% assign flow_label = pair | remove_first: kv[0] | remove_first: ":" %}{% endif %}{% endfor %}
+        <span class="diy-schema__link diy-flow--{{ step.flow }}"><span class="visually-hidden">{{ flow_label }}</span></span>
       {% endunless %}
     </li>
   {% endfor %}
 </ol>
+
+{% assign used = include.steps | map: "flow" | compact | uniq %}
+<ul class="diy-schema-legend ui-small" aria-label="Legende">
+  {% for pair in flow_labels %}{% assign kv = pair | split: ":" %}{% if used contains kv[0] %}
+    <li><span class="diy-schema-legend__line diy-flow--{{ kv[0] }}" aria-hidden="true"></span>{{ pair | remove_first: kv[0] | remove_first: ":" }}</li>
+  {% endif %}{% endfor %}
+  {% assign optional_steps = include.steps | where: "optional", true %}
+  {% if optional_steps.size > 0 %}<li><span class="diy-schema-legend__box" aria-hidden="true"></span>Optional</li>{% endif %}
+</ul>
+
+<details class="diy-costs diy-schema-details">
+  <summary class="ui-upper-small">Was macht welches Bauteil?</summary>
+  <dl>
+    {% for step in include.steps %}{% if step.text %}
+      <div><dt>{{ step.name }}</dt><dd>{{ step.text }}</dd></div>
+    {% endif %}{% endfor %}
+  </dl>
+</details>

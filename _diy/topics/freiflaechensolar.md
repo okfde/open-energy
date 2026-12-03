@@ -7,20 +7,30 @@ intro: "Wer einen großen Garten oder eine Wiese hat, kann Solarmodule auf einem
 schema_note: "Eine Gartenanlage ist entweder ein großes Steckersolargerät oder eine kleine Dachanlage am Boden. Ein Akku mit so viel kWh wie die Anlage kWp hat, macht sie auch zur Inselanlage für Werkstatt oder Hütte."
 schema:
   - name: "Gestell & Fundament"
-    text: "Holz, Aluprofile, Schraub- oder Betonfundamente"
-    flow: "trägt"
+    icon: gestell
+    detail: "Holz oder Alu"
+    text: "Holz oder Aluprofile auf Schraub- oder Betonfundamenten."
+    flow: kraft
   - name: "Solarmodule"
-    text: "neu oder gebraucht, frei ausrichtbar"
-    flow: "DC"
+    icon: solar
+    detail: "z. B. 11 kWp"
+    text: "Neue Module, frei ausrichtbar."
+    flow: dc
   - name: "Akku"
-    text: "11 kWh bei 11 kWp – für den Abend oder den Inselbetrieb"
-    flow: "DC"
+    icon: akku
+    detail: "11 kWh"
+    text: "11 kWh bei 11 kWp, für den Abend oder, wenn du unabhängig vom Stromnetz sein möchtest."
+    flow: dc
     optional: true
   - name: "Hybrid-Wechselrichter"
-    text: "lädt den Akku, speist ein oder versorgt als Insel"
-    flow: "AC (Erdkabel)"
+    icon: wechselrichter
+    detail: "Solar und Akku"
+    text: "Lädt den Akku, speist ein oder versorgt unabhängig vom Stromnetz (bei Inselanlagen oder Stromausfällen)."
+    flow: ac
   - name: "Hausanschluss"
-    text: "Anschluss durch Elektrofachbetrieb oder per Stecker bis 800 VA"
+    icon: haus
+    detail: "per Erdkabel"
+    text: "Erdkabel zum Haus. Anschluss durch einen Elektrofachbetrieb oder per Stecker bis 800 VA."
 ---
 
 ## Worum geht es?
@@ -28,6 +38,8 @@ schema:
 Eine Freiflächenanlage im Kleinen ist ein Gestell mit Modulen – im Garten, auf der Streuobstwiese oder neben der Scheune. Du kannst die Module steil nach Süden stellen, für den Winter optimieren oder senkrecht in Ost-West-Richtung als Zaun aufbauen. Gebrauchte Module aus abgebauten Dachanlagen sind hier ideal: Sie kosten wenig, und Platz ist meist genug da.
 
 Zwischen Garten und Haus braucht es ein Erdkabel. Plane den Kabelweg früh, denn längere Strecken brauchen größere Querschnitte und beeinflussen dadurch die Kosten.
+
+Durch die Veränderung der Einspeisevergütung macht bei einer großen Solaranlage ein Akku immer Sinn. Damit erhöhst du deinen Eigenverbrauch und sparst Geld. Der Akku sollte an deinen Jahresverbrauch angepasst sein. Als Faustregel gilt etwa 1 bis 1,5 kWh Speicher pro 1.000 kWh Jahresverbrauch.
 
 ## Rechtliche Rahmenbedingungen
 

@@ -7,19 +7,29 @@ intro: "Eine Inselanlage versorgt dich ganz ohne Stromnetz: Solarmodule oder ein
 schema_note: "Ohne Netz gibt es keinen Puffer: Der Akku ist hier kein Zusatz, sondern das Herz der Anlage. Er liefert, wenn die Sonne nicht scheint, und der Laderegler schützt ihn vor Überladung und Tiefentladung."
 schema:
   - name: "Solarmodule oder Windrad"
-    text: "z. B. 2 kWp an Gestell, Dach oder Balkon, dazu ein Kleinwindrad für den Winter"
-    flow: "Gleichstrom (DC)"
+    icon: solar
+    detail: "z. B. 2 kWp"
+    text: "Module an Gestell, Dach oder Balkon, dazu bei Bedarf ein Kleinwindrad für den Winter."
+    flow: dc
   - name: "Laderegler"
-    text: "MPPT-Regler für Solar, Laderegler mit Dump-Load für Wind"
-    flow: "Gleichstrom (DC)"
+    icon: laderegler
+    detail: "MPPT oder Dump-Load"
+    text: "Ein MPPT-Regler für Solar, ein Laderegler mit Dump-Load für Wind."
+    flow: dc
   - name: "Akku mit BMS"
-    text: "ca. 2 kWh, so viel wie die Anlage Leistung hat"
-    flow: "Gleichstrom (DC)"
+    icon: akku
+    detail: "ca. 2 kWh"
+    text: "So viel kWh, wie die Anlage kWp hat. Ohne Netz ist der Akku Pflicht."
+    flow: dc
   - name: "Inselwechselrichter"
-    text: "wandelt Gleich- in Wechselstrom, oft mit Laderegler in einem Gerät"
-    flow: "Wechselstrom (AC)"
+    icon: wechselrichter
+    detail: "230 V"
+    text: "Wandelt Gleich- in Wechselstrom, oft mit Laderegler in einem Gerät."
+    flow: ac
   - name: "Verbraucher"
-    text: "Licht, Kühlschrank, Werkzeug über eigene Steckdosen, nicht am Hausnetz"
+    icon: geraete
+    detail: "eigene Steckdosen"
+    text: "Licht, Kühlschrank oder Werkzeug über eigene Steckdosen, nicht am öffentlichen Stromnetz."
 ---
 
 ## Worum geht es?
