@@ -78,11 +78,17 @@ D0ry misst genau das. Wenn niemand zu Hause ist, und das ist bei Mietwohnungen t
 
 **Martin**: Der Prototyp funkt per LoRa, und das hat eine ziemlich hohe Reichweite. Ein Mehrfamilienhaus ist kein Problem. In den ersten Tests ging das Signal problemlos durch sechs Geschossdecken. Bei Reichweitentests draußen, mitten in der Münchner Bebauung, hatte ich auf 100 Metern immer noch guten Empfang. Der typische Fall ist ja: Der Stromzähler hängt im Keller, und ich will die Daten trotzdem in meiner Wohnung im fünften oder zehnten Stock empfangen.
 
+<div class="pull-quote">
+  <img src="{{ '/assets/images/icons/icon-quote.svg' | relative_url }}" alt="">
+  <p>„In den ersten Tests ging das Signal problemlos durch sechs Geschossdecken.“</p>
+</div>
+
 Das klappt sogar aus dem geschlossenen Zählerschrank heraus. Man hängt das Gerät samt Antenne einfach in den Metallschrank. Das klingt erst mal so, als wäre alles abgeschirmt, aber das Signal kommt trotzdem durch. Man muss also nichts durchbohren und keine Antenne nach außen legen.
 
 Das Besondere am Design ist, dass sich diese Reichweite mit dem Batteriebetrieb verträgt. Stark senden kann man natürlich immer. LoRa braucht dabei aber relativ wenig Energie. Mit zwei AA-Batterien läuft D0ry mehrere Jahre.
 
-### Schritt 4: Gateway neben den Wechselrichter stellen und verbinden. 
+### Schritt 4: Gateway neben den Wechselrichter stellen und verbinden.
+
 ***Maximilian: Wie richte ich D0ry als Laie ein, zum Beispiel mit einem Wechselrichter von Hoymiles?***
 
 **Martin**: In der Minimalversion klemmst du den Lesekopf auf den Stromzähler und stellst das Gateway neben den Wechselrichter. Das Gateway spannt ein eigenes WLAN auf, das heißt dann zum Beispiel „Solar-WLAN“. In der App deines Wechselrichters stellst du ein, dass er sich mit diesem WLAN verbinden soll.
@@ -95,7 +101,7 @@ Die meisten Wechselrichter haben eine REST-API, also eine Schnittstelle, über d
 
 Die Anbindung an Home Assistant habe ich ehrlich gesagt noch nicht ausprobiert. Ich habe selbst keinen Home Assistant und mich bisher auf die lokale Steuerung konzentriert. Wahrscheinlich ist MQTT dafür der einfachste Weg, technisch ist das nicht weit von der REST-API entfernt. Das ist jetzt der letzte Baustein, der noch fehlt.
 
-### Schritt 5: Sicher betreiben - der Wechselrichter hängt jetzt nur noch im abgeschirmten Solar-WLAN und nicht mehr im offenen Internet. Wer die Werte manipulieren will, muss physisch in den Keller und selbst dann geht im schlimmsten Fall nur etwas Akkuladung verloren.
+### Schritt 5: Sicher betreiben. Der Wechselrichter hängt jetzt nur noch im abgeschirmten Solar-WLAN und nicht mehr im offenen Internet. Wer die Werte manipulieren will, muss physisch in den Keller und selbst dann geht im schlimmsten Fall nur etwas Akkuladung verloren.
 
 ***Maximilian: Der Lesekopf hängt im Keller, wo im Zweifel jeder rankommt. Wie schützt du das System vor Manipulation?***
 
@@ -107,6 +113,11 @@ Im schlimmsten Fall entlädt sich dadurch die Batterie, oder das Balkonkraftwerk
 
 **Martin**: Die Steuerung beruht ausschließlich auf den Daten von Wechselrichter und Stromzähler. D0ry veröffentlicht Daten, lässt sich aber nicht von außen steuern. Das verringert die Angriffsfläche.
 
+<div class="pull-quote">
+  <img src="{{ '/assets/images/icons/icon-quote.svg' | relative_url }}" alt="">
+  <p>„Intelligent steuern ja, aber ohne dass man per Knopfdruck von außen alle Wechselrichter ausschalten kann.“</p>
+</div>
+
 Perspektivisch wird Steuerung aber spannend. Mit flexiblen Stromtarifen stellt sich die Frage, wann man das E-Auto lädt oder den Speicher vollmacht. Dafür muss man wissen, wie viel Strom man gerade braucht, und D0ry ist ein Baustein für solche intelligenten Haushalte. Dann muss man genau überlegen, welche Steuerbefehle man akzeptiert. Ich finde, man sollte nicht beliebige Befehle sofort umsetzen, sondern sie zum Beispiel zufällig über 30 Sekunden verteilen. Sonst schalten alle zur gleichen Viertelstunde gleichzeitig, weil der Strom gerade günstiger wird, und das Netz bekommt jedes Mal einen großen Lastwechsel ab. Intelligent steuern ja, aber ohne dass man per Knopfdruck von außen alle Wechselrichter ausschalten kann.
 
 ### Schritt 6: Erfahrungen zurückgeben. Jeder Zähler und jeder Wechselrichter hat seine Eigenheiten. Wer D0ry mit dem eigenen Modell testet und meldet, wo es hakt, hilft dabei, dass daraus ein Plug-and-Play-Produkt für alle wird.
@@ -116,6 +127,11 @@ Perspektivisch wird Steuerung aber spannend. Mit flexiblen Stromtarifen stellt s
 **Martin**: Die Seite zum Stromzähler ist mehr oder weniger fertig. Die Platine soll noch kleiner werden, und beim Gateway geht es jetzt um Integration und Schnittstellen, also um die Kommunikation mit Wechselrichtern und mit Home Assistant. Dann will ich die neue Revision veröffentlichen, damit Leute D0ry ausprobieren können. Funktional ist es. Die Frage ist aber, ob es das ist, was man im Alltag wirklich haben will, oder ob es noch Ecken und Kanten gibt.
 
 Am meisten hilft es mir, wenn Leute D0ry mit unterschiedlichen Wechselrichtern und Stromzählern ausprobieren. Einen wirklich offenen Wechselrichter gibt es leider noch nicht. Man ist also auf die Schnittstellen der Hersteller angewiesen und manche Geräte lassen besser mit sich reden als andere. Ziel ist es, nach und nach die gängigen Modelle abzudecken. Am Ende soll D0ry ein Plug-and-Play-Produkt sein: auf den Zähler klemmen, Gateway neben den Wechselrichter stellen, fertig.
+
+<div class="pull-quote">
+  <img src="{{ '/assets/images/icons/icon-quote.svg' | relative_url }}" alt="">
+  <p>„Theoretisch ist alles standardisiert, praktisch hat jeder Zähler so seine Macken.“</p>
+</div>
 
 Auch bei den Stromzählern gibt es Eigenheiten. Um die Schnittstelle freizuschalten, bekommt man vom Messstellenbetreiber eine PIN und jedes Modell will die etwas anders eingegeben haben. Theoretisch ist alles standardisiert, praktisch hat jeder Zähler so seine Macken. Ich habe gerade drei Zähler zum Testen, hoffentlich bald ein paar mehr. Wenn Leute sich dafür interessieren, D0ry bei sich ausprobieren und mir sagen, wo es hakt, wäre das das Allerbeste.
 
