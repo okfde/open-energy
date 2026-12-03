@@ -31,21 +31,21 @@
 
 - slug: balkonsolar
   title: "Balkonsolar"
-  excerpt: "Ein bis vier Solarmodule am Geländer, an der Wand oder im Garten, per Stecker ans Hausnetz. Der schnellste Weg zu eigenem Strom – auch zur Miete."
-  cost_buy: "ab 900 €"
-  cost_buy_note: "800 Wp / 800 W mit 1-kWh-Akku: Set ab 300 € + Steckerspeicher ab 400 € + Einspeisesteckdose vom Elektriker ab 200 €"
-  cost_diy: "ab 740 €"
-  cost_diy_note: "800 Wp / 800 W mit 1-kWh-Akku: neue Module, Akku und Halterung selbst gebaut – Stecker statt Elektriker"
+  excerpt: "Ein bis vier Solarmodule am Geländer, an der Wand oder im Garten, per Stecker ans Hausnetz. Der schnellste Weg zu eigenem Strom – auch, wenn du zur Miete wohnst."
+  cost_buy: "ab 1.100 €"
+  cost_buy_note: "2 kWp Modulleistung mit 2-kWh-Akku: Set mit 4 Modulen ab 500 € + Steckerspeicher ab 600 €"
+  cost_diy: "ab 1.000 €"
+  cost_diy_note: "2 kWp Modulleistung mit 2-kWh-Akku: neue Module, Akku und Halterung selbst gebaut"
   cost_diy_items:
-    - ["2 Solarmodule, zusammen ca. 800 Wp, neu", "140 €"]
-    - ["Mikrowechselrichter 800 VA, neu", "150 €"]
-    - ["Akku 1 kWh, selbst gebaut (4 LiFePO4-Zellen, BMS)", "200 €"]
+    - ["4 Solarmodule, zusammen ca. 2 kWp, neu", "260 €"]
+    - ["Mikrowechselrichter 800 VA mit 4 Eingängen, neu", "180 €"]
+    - ["Akku 2 kWh, selbst gebaut (8 LiFePO4-Zellen, BMS, Gehäuse)", "280 €"]
     - ["MPPT-Laderegler für den Akku", "100 €"]
-    - ["Absicherung: DC-Sicherung, Gehäuse", "50 €"]
+    - ["Absicherung: DC-Sicherung mit Trenner", "50 €"]
     - ["Solarkabel, MC4-Stecker, Anschlusskabel mit Stecker", "50 €"]
-    - ["Halterung aus Holz oder Alu, selbst gebaut", "50 €"]
+    - ["Halterung für 4 Module aus Holz oder Alu, selbst gebaut", "80 €"]
   legal_fact: "800 W / 2.000 Wp"
-  legal: "Keine Baugenehmigung, keine Anmeldung beim Netzbetreiber – nur vereinfacht ins Marktstammdatenregister."
+  legal: "Keine Baugenehmigung, keine Anmeldung beim Netzbetreiber nötig, nur ins Marktstammdatenregister eintragen und loslegen."
   image: "/assets/images/illustrations/illu-balkonkraftwerk.png"
   match:
     "on": [miete-balkon, miete-garten, eigenheim-balkon, eigenheim-garten, kleingarten]
