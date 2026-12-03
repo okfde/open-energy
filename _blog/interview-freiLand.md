@@ -11,7 +11,7 @@ image: "/assets/images/photos/blog/freiland-4.jpeg"
 
 <figure class="article-figure">
   <img src="{{ '/assets/images/photos/blog/freiland-4.jpeg' | relative_url }}" alt="">
-  <figcaption> Ein Bauwerk, zwei Energiequellen: Die Giraffe vereint Sonne und Wind. 6</figcaption>
+  <figcaption> Ein Bauwerk, zwei Energiequellen: Die Giraffe vereint Sonne und Wind.</figcaption>
 </figure>
 
 ### Schritt 1: Prüfen, ob es lokale Förderungen gibt!
